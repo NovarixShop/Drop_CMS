@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname, useRouter } from 'next/navigation';
-import { LayoutDashboard, Package, LogOut, Users, Tag, FolderTree, ShoppingBag, ShieldCheck } from 'lucide-react';
+import { LayoutDashboard, Package, LogOut, Users, Tag, FolderTree, ShoppingBag, ShieldCheck, FileSpreadsheet } from 'lucide-react';
 import { useAuthStore } from '@/store/useAuthStore';
 
 export default function Sidebar() {
@@ -21,6 +21,7 @@ export default function Sidebar() {
     { name: 'Orders', href: '/orders', icon: ShoppingBag },
     { name: 'Users', href: '/users', icon: Users },
     { name: 'Products', href: '/products', icon: Package },
+    { name: 'Bulk Import', href: '/bulk-import', icon: FileSpreadsheet },
     { name: 'Categories', href: '/categories', icon: FolderTree },
     { name: 'Deals', href: '/deals', icon: Tag },
     { name: 'Admins', href: '/admins', icon: ShieldCheck },
